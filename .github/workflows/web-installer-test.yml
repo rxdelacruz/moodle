@@ -32,7 +32,7 @@ jobs:
         run: echo "REPOSITORY_URL=${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}" >> $GITHUB_ENV
         shell: bash
 
-      - uses: moodlehq/moodle-webinstaller-test@main
+      - uses: lameze/moodle-webinstaller-test@MDL-90951-php81-lock
         with:
           repository: ${{ env.REPOSITORY_URL }}
           branch: ${{ github.ref_name }}
