@@ -113,7 +113,7 @@ final class bulk_route_test extends route_testcase {
         $this->add_request_to_bulk_body(
             $this->create_request(
                 'GET',
-                '/templates/boost/core/modal',
+                '/templates/boost:en/core/modal',
                 prefix: route_loader_interface::ROUTE_GROUP_API,
             ),
             'boundary',
@@ -124,7 +124,7 @@ final class bulk_route_test extends route_testcase {
         $this->add_request_to_bulk_body(
             $this->create_request(
                 'GET',
-                '/templates/boost/core/loginform',
+                '/templates/boost:en/core/loginform',
                 prefix: route_loader_interface::ROUTE_GROUP_API,
             ),
             'boundary',
@@ -135,7 +135,7 @@ final class bulk_route_test extends route_testcase {
         $this->add_request_to_bulk_body(
             $this->create_request(
                 'GET',
-                '/templates/boost/core/notfound',
+                '/templates/boost:en/core/notfound',
                 prefix: route_loader_interface::ROUTE_GROUP_API,
             ),
             'boundary',
@@ -178,7 +178,7 @@ final class bulk_route_test extends route_testcase {
 
         $responseb = self::get_response_from_part($parts[1]);
         $this->assertEquals(200, $responseb->getStatusCode());
-        $this->assertJson($responsea->getBody());
+        $this->assertJson($responseb->getBody());
 
         $responsec = self::get_response_from_part($parts[2]);
         $this->assertEquals(404, $responsec->getStatusCode());
